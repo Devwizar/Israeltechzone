@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="TechZone: tienda demostrativa de productos tecnológicos.">
+    <title>TechZone | Tecnología para todos</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <header class="header">
+        <div class="container nav-bar">
+            <a class="logo" href="#inicio">Tech<span>Zone</span></a>
+
+            <nav>
+                <a href="#inicio">Inicio</a>
+                <a href="#productos">Productos</a>
+                <a href="#carrito">Carrito <span id="cartCount">0</span></a>
+            </nav>
+
+            <p class="creator">Creado por <strong>Israel Melo</strong></p>
+        </div>
+    </header>
+
+    <main>
+        <section class="hero" id="inicio">
+            <div class="container hero-content">
+                <p class="eyebrow">TECNOLOGÍA PARA TU DÍA A DÍA</p>
+                <h1>Todo lo que necesitas, <span>en un solo lugar.</span></h1>
+                <p>Encuentra dispositivos y accesorios para estudiar, trabajar y disfrutar.</p>
+                <a class="button button-light" href="#productos">Ver productos</a>
+            </div>
+        </section>
+
+        <section class="container catalog" id="productos">
+            <div class="section-heading">
+                <div>
+                    <p class="eyebrow">NUESTRO CATÁLOGO</p>
+                    <h2>Productos destacados</h2>
+                    <p class="muted">Una selección de tecnología para ti.</p>
+                </div>
+
+                <div class="filters">
+                    <input type="search" id="searchInput" placeholder="Buscar producto..." aria-label="Buscar producto">
+                    <select id="categoryFilter" aria-label="Filtrar por categoría">
+                        <option value="todos">Todas las categorías</option>
+                        <option value="computadoras">Computadoras</option>
+                        <option value="celulares">Celulares</option>
+                        <option value="accesorios">Accesorios</option>
+                    </select>
+                </div>
+            </div>
+
+            <!-- Estos tres productos están escritos directamente en HTML. -->
+            <div class="product-grid" id="productGrid">
+                <article class="product-card" data-name="Laptop Pro 14 pulgadas" data-category="computadoras" data-price="47900">
+                    <img
+                        src="https://images.unsplash.com/photo-1496181133206-80ce9b88a853?auto=format&fit=crop&w=900&q=85"
+                        alt="Computadora portátil sobre un escritorio"
+                        loading="lazy">
+                    <div class="product-info">
+                        <span class="category">Computadoras</span>
+                        <h3>Laptop Pro 14 pulgadas</h3>
+                        <p>Una opción práctica para estudiar, trabajar y realizar tus proyectos.</p>
+                        <div class="product-bottom">
+                            <strong>RD$47,900</strong>
+                            <button class="add-button" type="button">Agregar al carrito</button>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="product-card" data-name="Smartphone Nova 256 GB" data-category="celulares" data-price="28500">
+                    <img
+                        src="https://images.unsplash.com/photo-1511707171634-5f897ff02aa9?auto=format&fit=crop&w=900&q=85"
+                        alt="Teléfono inteligente moderno"
+                        loading="lazy">
+                    <div class="product-info">
+                        <span class="category">Celulares</span>
+                        <h3>Smartphone Nova 256 GB</h3>
+                        <p>Diseño moderno, buena capacidad y espacio para tus aplicaciones.</p>
+                        <div class="product-bottom">
+                            <strong>RD$28,500</strong>
+                            <button class="add-button" type="button">Agregar al carrito</button>
+                        </div>
+                    </div>
+                </article>
+
+                <article class="product-card" data-name="Auriculares SoundBeat" data-category="accesorios" data-price="3950">
+                    <img
+                        src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e?auto=format&fit=crop&w=900&q=85"
+                        alt="Auriculares de diadema"
+                        loading="lazy">
+                    <div class="product-info">
+                        <span class="category">Accesorios</span>
+                        <h3>Auriculares SoundBeat</h3>
+                        <p>Comodidad y sonido para escuchar música o tomar tus clases.</p>
+                        <div class="product-bottom">
+                            <strong>RD$3,950</strong>
+                            <button class="add-button" type="button">Agregar al carrito</button>
+                        </div>
+                    </div>
+                </article>
+            </div>
+            <p class="no-results" id="noResults" hidden>No se encontraron productos.</p>
+        </section>
+
+        <section class="container cart-section" id="carrito">
+            <div class="cart-heading">
+                <div>
+                    <p class="eyebrow">TU COMPRA</p>
+                    <h2>Carrito de compras</h2>
+                </div>
+                <button class="clear-button" id="clearCart" type="button">Vaciar carrito</button>
+            </div>
+            <div id="cartItems" class="cart-items">
+                <p class="empty-cart">Todavía no has agregado productos.</p>
+            </div>
+            <div class="cart-total">
+                <span>Total</span>
+                <strong id="cartTotal">RD$0</strong>
+            </div>
+            <p class="note">Esta es una demostración académica. No se realizan pagos reales.</p>
+        </section>
+    </main>
+
+    <footer class="footer">
+        <div class="container footer-content">
+            <p><strong>TechZone</strong> · Proyecto académico</p>
+            <p>Diseñado y creado por <strong>Israel Melo</strong></p>
+            <a href="https://unsplash.com/license" target="_blank" rel="noopener noreferrer">Licencia de las imágenes</a>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
